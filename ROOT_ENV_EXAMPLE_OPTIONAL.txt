@@ -1,0 +1,3 @@
+If your project reads environment variables from the repository root instead of frontend/ or backend/,
+create a root .env.example containing only the variable NAMES and safe placeholder values that your code actually uses.
+Do not keep duplicate examples if they confuse setup. Never copy real credentials into any example file.
